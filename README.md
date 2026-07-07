@@ -1,1 +1,1 @@
-# mi-primer-proyecto
+# Mi primer proyecto con Claude Code
